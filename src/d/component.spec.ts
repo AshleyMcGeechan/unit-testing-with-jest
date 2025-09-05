@@ -6,10 +6,15 @@ describe('Component', () => {
     let component: Component;
     beforeEach(() => {
         component = new Component();
-        component.setUser(mockData);
+        component.setUser(mockUser());
     });
 
+    function mockUser(): User {
+        return <User>{ ...mockData };
+    }
+
     it('should return age as undefined if no user', () => {
+        component.setUser(undefined);
         expect(component.age).toBeUndefined();
     });
 
