@@ -1,6 +1,4 @@
-import { observable } from 'rxjs';
-import { Shop, Car, Order } from './component';
-import exp from 'constants';
+import { Shop, Car } from './component';
 
 const mockCarData: Car = {
     make: 'Toyoda',
